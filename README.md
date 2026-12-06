@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/FastRemote.svg" width="100%" alt="FastRemote"></p>
+
 <div align="center">
 
 <img src="assets/logo-256.png" width="88" alt="FastRemote">
